@@ -68,9 +68,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_2990.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_plus_1746.csv"),
+    Path("/data/loto7_4736_k99.csv"),
+    Path("/data/loto7_4736_k99_loto_2990.csv"),
+    Path("/data/loto7_4736_k99_loto_plus_1746.csv"),
 )
 
 
@@ -3491,17 +3491,17 @@ Qiskit Ancilla Correction | Exact Tree MAP
 loto7_4736_k99.csv
 VALIDACIJA | NLL 16.54718267
 TEST       | NLL 16.54786312
-NEXT       | 08 10 22 23 26 29 34
+NEXT       | 08 x 22 y 26 z 34
 
 loto7_4736_k99_loto_2990.csv
 VALIDACIJA | NLL 16.56186143
 TEST       | NLL 16.55012888
-NEXT       | 03 06 07 08 09 35 39
+NEXT       | 03 x 07 y 09 z 39
 
 loto7_4736_k99_loto_plus_1746.csv
 VALIDACIJA | NLL 16.57757017
 TEST       | NLL 16.55644474
-NEXT       | 02 08 11 18 23 26 29
+NEXT       | 02 x 11 y 23 z 29
 UPOZORENJE | GMM nije potvrdio punu konvergenciju.
 
 ==================================================================
